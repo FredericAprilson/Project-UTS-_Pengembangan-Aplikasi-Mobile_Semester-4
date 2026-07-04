@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "279519099922",
+    "project_id": "project-uas-40052",
+    "storage_bucket": "project-uas-40052.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279519099922:android:d6d8a0048159a5233baccb",
+        "android_client_info": {
+          "package_name": "com.example.project_uts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL_W7UuIA_bSL8me8WrSzOoGqlE__tWwk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
